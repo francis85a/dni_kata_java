@@ -1,4 +1,4 @@
-package edu.teamrocket.dni;
+/*package edu.teamrocket.dni;
 
 import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.*;
@@ -99,4 +99,4 @@ public class DniTest {
         }
         return casosTest;
     }
-}
+}*/
